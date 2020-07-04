@@ -10,3 +10,5 @@ It's still very much work in progress.  Let me know if it works or not.. remembe
 
 ***
 
+
+[ZIP FILE OF WORK-IN-PROGRESS](https://github.com/CommanderCoder/BeebEm/raw/distribution/beebem5-distribution.zip)
